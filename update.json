@@ -1,13 +1,22 @@
 {
-  "versionCode": 6,
-  "versionName": "0.5.1",
-  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.1-6/LIBRARY-X.apk",
-  "apkSizeBytes": 27823382,
-  "apkSha256": "6606454086139457edeb880a2d428d9d07f687184f9954e21fab1ad4c90ec302",
+  "versionCode": 7,
+  "versionName": "0.5.2",
+  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.2-7/LIBRARY-X.apk",
+  "apkSizeBytes": 28415650,
+  "apkSha256": "d0d5da19934a2717ea3f68d444dae1eaa0b7cb20b4e9df83f048d498eb9ff64e",
   "releaseNotes": [
-    "کاهش مصرف حافظه هنگام نمایش PDF؛ محدودسازی اندازهٔ جلد کتاب و آواتار؛ مدیریت بهتر خطای دسترسی به فایل PDF؛ جلوگیری از بسته‌شدن برنامه در صورت خطای زمان‌بندی بررسی آپدیت."
+    "انتقال نسخهٔ ۰.۵.۱ به ۰.۵.۲ با پچ کم‌حجم؛ ثبت محلی گزارش کرش‌های بعدی و امکان اشتراک‌گذاری دستی آن‌ها؛ جلوگیری از دانلود خودکار APK کامل در صورت شکست پچ همان نسخه."
   ],
   "updateType": "apk",
   "minimumSupportedVersionCode": null,
-  "publishedAt": "2026-11-28T20:15:01Z"
+  "publishedAt": "2026-11-28T20:51:00Z",
+  "delta": {
+    "fromVersionCode": 6,
+    "fromApkSha256": "6606454086139457edeb880a2d428d9d07f687184f9954e21fab1ad4c90ec302",
+    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.2-7/LIBRARY-X-0.5.1-to-0.5.2.bsdiff",
+    "patchSizeBytes": 611459,
+    "patchSha256": "3c673cd8fdf4b38f16c678193b1548e4e6ce88d4e9db21a3ced913bd1da0d346",
+    "targetApkSizeBytes": 28415650,
+    "targetApkSha256": "d0d5da19934a2717ea3f68d444dae1eaa0b7cb20b4e9df83f048d498eb9ff64e"
+  }
 }
