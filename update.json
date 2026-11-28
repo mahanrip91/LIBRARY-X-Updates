@@ -1,0 +1,13 @@
+{
+  "versionCode": 5,
+  "versionName": "0.5.0",
+  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.0-5/LIBRARY-X.apk",
+  "apkSizeBytes": 27806998,
+  "apkSha256": "20616f22a7b99616bf4a60eeb521596dae52c3b3c750910d0a621e8d87cbb113",
+  "releaseNotes": [
+    "افزودن سیستم به‌روزرسانی خودکار؛ بررسی نسخه در پس‌زمینه هر ۶ ساعت؛ اعلان نسخه جدید؛ دانلود امن با اعتبارسنجی امضای مانیفست، SHA-256 و امضای APK؛ نصب از طریق نصب‌کننده رسمی اندروید؛ پشتیبانی از پچ کم‌حجم در نسخه‌های آینده با بازگشت خودکار به فایل کامل."
+  ],
+  "updateType": "apk",
+  "minimumSupportedVersionCode": null,
+  "publishedAt": "2026-11-28T19:50:00Z"
+}
