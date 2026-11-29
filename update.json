@@ -1,24 +1,24 @@
 {
-  "versionCode": 14,
-  "versionName": "0.5.9",
-  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.9-14/app-release.apk",
-  "apkSizeBytes": 19196638,
-  "apkSha256": "f9ff32bfc6aa0a7765f7641764762cc19ccd5a70f7ad8f849c38d2441fcdbc5d",
+  "versionCode": 15,
+  "versionName": "0.5.10",
+  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.10-15/app-release.apk",
+  "apkSizeBytes": 19196634,
+  "apkSha256": "39003f11cabf19c84407fd34558dcb932c8c69dfd20e56ac67b016a2eae668c8",
   "releaseNotes": [
-    "سطح بزرگ‌نمایی بین صفحه‌های یک کتاب حفظ می‌شود و با ورق‌زدن به حالت عادی برنمی‌گردد.",
-    "با بازکردن کتاب دیگر، زوم برای کتاب جدید از ۱ برابر شروع می‌شود.",
-    "انیمیشن کوتاه ذره‌بین‌ها و زوم پیوسته با نگه‌داشتن دکمه‌ها حفظ شده است."
+    "صفحه‌های PDF با نسبت ابعاد واقعی خودشان در مرکز نمایشگر قرار می‌گیرند.",
+    "صفحه‌های عریض و باریک دیگر به چپ یا راست متمایل نمی‌شوند.",
+    "منطق ورق‌زدن و جابه‌جایی بین صفحه‌ها بدون تغییر باقی مانده است."
   ],
   "updateType": "apk",
   "minimumSupportedVersionCode": null,
-  "publishedAt": "2026-11-29T18:33:02Z",
+  "publishedAt": "2026-11-29T19:08:43Z",
   "delta": {
-    "fromVersionCode": 13,
-    "fromApkSha256": "d4ea5e686ce02a8579597a0029336038225f74daac095d1243e0762a000d9d54",
-    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.9-14/LIBRARY-X-0.5.8-to-0.5.9.bsdiff",
-    "patchSha256": "8bbcaad77c3cdc0fd1c232754b3b4d1f498e3e48c1b51a1c8334e540e1a8fbd2",
-    "patchSizeBytes": 3361617,
-    "targetApkSizeBytes": 19196638,
-    "targetApkSha256": "f9ff32bfc6aa0a7765f7641764762cc19ccd5a70f7ad8f849c38d2441fcdbc5d"
+    "fromVersionCode": 14,
+    "fromApkSha256": "f9ff32bfc6aa0a7765f7641764762cc19ccd5a70f7ad8f849c38d2441fcdbc5d",
+    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.10-15/LIBRARY-X-0.5.9-to-0.5.10.bsdiff",
+    "patchSha256": "6599cc5b5763ab954eda2c04463b89f4274d3cc96e96074ab09bae9d5549e66f",
+    "patchSizeBytes": 3463833,
+    "targetApkSizeBytes": 19196634,
+    "targetApkSha256": "39003f11cabf19c84407fd34558dcb932c8c69dfd20e56ac67b016a2eae668c8"
   }
 }
