@@ -1,23 +1,24 @@
 {
-  "versionCode": 12,
-  "versionName": "0.5.7",
-  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.7-12/app-release.apk",
-  "apkSizeBytes": 19196638,
-  "apkSha256": "b5cc98ade88233bb1b6fc62dfb720b873121ef60ccb1aa24a76af8739fd342f7",
+  "versionCode": 13,
+  "versionName": "0.5.8",
+  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.8-13/app-release.apk",
+  "apkSizeBytes": 19196642,
+  "apkSha256": "d4ea5e686ce02a8579597a0029336038225f74daac095d1243e0762a000d9d54",
   "releaseNotes": [
-    "افزودن زوم با دکمه‌های شناور ذره‌بین مثبت و منفی در پایین سمت راست صفحه PDF؛ کنترل‌ها با لمس صفحه ظاهر می‌شوند و پس از ۲٫۴ ثانیه بی‌استفاده‌ماندن محو می‌شوند.",
+    "نمایش و محوشدن ذره‌بین‌ها با Fade کوتاه و نرم انجام می‌شود.",
+    "با نگه‌داشتن دکمه مثبت یا منفی، زوم به‌صورت پیوسته و مرحله‌ای تا رهاکردن انگشت تغییر می‌کند؛ لمس کوتاه همچنان یک پله است.",
     "منطق ورق‌زدن افقی PDF بدون تغییر حفظ شده است."
   ],
   "updateType": "apk",
   "minimumSupportedVersionCode": null,
-  "publishedAt": "2026-11-29T17:47:56Z",
+  "publishedAt": "2026-11-29T18:14:12Z",
   "delta": {
-    "fromVersionCode": 11,
-    "fromApkSha256": "b73db5d6ee4247baf3d73995efd1424da1bed34b344494c82151acea811a7045",
-    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.7-12/LIBRARY-X-0.5.6-to-0.5.7.bsdiff",
-    "patchSha256": "9731519e3f958b8eda6bad6a616188c0334640c678c72473187f65ca990d7b7d",
-    "patchSizeBytes": 3493354,
-    "targetApkSizeBytes": 19196638,
-    "targetApkSha256": "b5cc98ade88233bb1b6fc62dfb720b873121ef60ccb1aa24a76af8739fd342f7"
+    "fromVersionCode": 12,
+    "fromApkSha256": "b5cc98ade88233bb1b6fc62dfb720b873121ef60ccb1aa24a76af8739fd342f7",
+    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.8-13/LIBRARY-X-0.5.7-to-0.5.8.bsdiff",
+    "patchSha256": "7ade494d31e6da49e05be45334c7123eabab149d6d79987f69dd7413d16fe095",
+    "patchSizeBytes": 3498286,
+    "targetApkSizeBytes": 19196642,
+    "targetApkSha256": "d4ea5e686ce02a8579597a0029336038225f74daac095d1243e0762a000d9d54"
   }
 }
