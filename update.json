@@ -1,11 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "0.5.4",
-  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.4-9/LIBRARY-X.apk",
-  "apkSizeBytes": 19196638,
-  "apkSha256": "f56886cf838017d4f70a32f030971c41dde01e1a03a4ce9406662122335a08b0",
-  "releaseNotes": ["رفع خطای فرمت پیکسل PDF، بهبود ورق‌زدن افقی، فاصلهٔ استاندارد بین صفحات و افزودن حالت تمام‌صفحهٔ واقعی."],
+  "versionCode": 10,
+  "versionName": "0.5.5",
+  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.5-10/LIBRARY-X.apk",
+  "apkSizeBytes": 19180254,
+  "apkSha256": "ac25f849cce197144b6fa6fb8cdb4ee9c4037fb1efbd331c819e310883029775",
+  "releaseNotes": [
+    "رفع تداخل تشخیص حرکت/زوم با ورق‌زن افقی PDF؛ سوایپ صفحه مستقیماً به صفحه‌گردان سپرده شد. زوم لمسی موقتاً غیرفعال شد تا ورق‌زدن قابل‌اعتماد باشد."
+  ],
   "updateType": "apk",
   "minimumSupportedVersionCode": null,
-  "publishedAt": "2026-11-29T17:10:00Z"
+  "publishedAt": "2026-11-29T17:22:42Z"
 }
