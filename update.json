@@ -1,24 +1,25 @@
 {
-  "versionCode": 15,
-  "versionName": "0.5.10",
-  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.10-15/app-release.apk",
-  "apkSizeBytes": 19196634,
-  "apkSha256": "39003f11cabf19c84407fd34558dcb932c8c69dfd20e56ac67b016a2eae668c8",
+  "versionCode": 16,
+  "versionName": "0.5.11",
+  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.11-16/app-release.apk",
+  "apkSizeBytes": 19213018,
+  "apkSha256": "7df1fbad88547c63e7256ca69b74e68ac1f265ef8fcc5be434d2da2fbe6a4344",
   "releaseNotes": [
-    "صفحه‌های PDF با نسبت ابعاد واقعی خودشان در مرکز نمایشگر قرار می‌گیرند.",
-    "صفحه‌های عریض و باریک دیگر به چپ یا راست متمایل نمی‌شوند.",
-    "منطق ورق‌زدن و جابه‌جایی بین صفحه‌ها بدون تغییر باقی مانده است."
+    "افزودن کتاب حالا دو روش جداگانه دارد: افزودن تکی PDF یا افزودن چندتایی از فایل ZIP.",
+    "در روش ZIP، همه PDFهای معتبر استخراج می‌شوند و کتاب‌های تکراری دوباره وارد نمی‌شوند.",
+    "قفسه‌ها دکمهٔ مستقل «باز کردن قفسه» دارند و داخل هر قفسه جلد کتاب‌ها، درصد مطالعه، صفحهٔ فعلی و وضعیت خواندن نمایش داده می‌شود.",
+    "با انتخاب هر کتاب در قفسه، همان کتاب مستقیماً باز می‌شود."
   ],
   "updateType": "apk",
   "minimumSupportedVersionCode": null,
-  "publishedAt": "2026-11-29T19:08:43Z",
+  "publishedAt": "2026-11-29T19:37:10Z",
   "delta": {
-    "fromVersionCode": 14,
-    "fromApkSha256": "f9ff32bfc6aa0a7765f7641764762cc19ccd5a70f7ad8f849c38d2441fcdbc5d",
-    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.10-15/LIBRARY-X-0.5.9-to-0.5.10.bsdiff",
-    "patchSha256": "6599cc5b5763ab954eda2c04463b89f4274d3cc96e96074ab09bae9d5549e66f",
-    "patchSizeBytes": 3463833,
-    "targetApkSizeBytes": 19196634,
-    "targetApkSha256": "39003f11cabf19c84407fd34558dcb932c8c69dfd20e56ac67b016a2eae668c8"
+    "fromVersionCode": 15,
+    "fromApkSha256": "39003f11cabf19c84407fd34558dcb932c8c69dfd20e56ac67b016a2eae668c8",
+    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.11-16/LIBRARY-X-0.5.10-to-0.5.11.bsdiff",
+    "patchSha256": "50e3044354f91296e3a9ada59406265e3ad06848166f419cafa5fa75f5f94424",
+    "patchSizeBytes": 3513990,
+    "targetApkSizeBytes": 19213018,
+    "targetApkSha256": "7df1fbad88547c63e7256ca69b74e68ac1f265ef8fcc5be434d2da2fbe6a4344"
   }
 }
