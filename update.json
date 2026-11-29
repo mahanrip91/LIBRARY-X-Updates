@@ -1,22 +1,22 @@
 {
-  "versionCode": 7,
-  "versionName": "0.5.2",
-  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.2-7/LIBRARY-X.apk",
-  "apkSizeBytes": 28415650,
-  "apkSha256": "d0d5da19934a2717ea3f68d444dae1eaa0b7cb20b4e9df83f048d498eb9ff64e",
+  "versionCode": 8,
+  "versionName": "0.5.3",
+  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.3-8/LIBRARY-X.apk",
+  "apkSizeBytes": 27823382,
+  "apkSha256": "7905fc339c83684f9b2d403985532c88ee5e3c4c080c8f616656b462cb5427a4",
   "releaseNotes": [
-    "انتقال نسخهٔ ۰.۵.۱ به ۰.۵.۲ با پچ کم‌حجم؛ ثبت محلی گزارش کرش‌های بعدی و امکان اشتراک‌گذاری دستی آن‌ها؛ جلوگیری از دانلود خودکار APK کامل در صورت شکست پچ همان نسخه."
+    "رفع مشکل ورق‌زدن PDF با صفحه‌گردان افقی روان‌تر و فاصلهٔ مشخص بین صفحات؛ افزودن حالت تمام‌صفحهٔ واقعی با پنهان‌شدن نوارهای سیستم؛ کاهش مصرف حافظه هنگام رندر صفحات برای کم‌کردن احتمال کرش."
   ],
   "updateType": "apk",
   "minimumSupportedVersionCode": null,
-  "publishedAt": "2026-11-28T20:51:00Z",
+  "publishedAt": "2026-11-29T12:07:42Z",
   "delta": {
-    "fromVersionCode": 6,
-    "fromApkSha256": "6606454086139457edeb880a2d428d9d07f687184f9954e21fab1ad4c90ec302",
-    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.2-7/LIBRARY-X-0.5.1-to-0.5.2.bsdiff",
-    "patchSizeBytes": 611459,
-    "patchSha256": "3c673cd8fdf4b38f16c678193b1548e4e6ce88d4e9db21a3ced913bd1da0d346",
-    "targetApkSizeBytes": 28415650,
-    "targetApkSha256": "d0d5da19934a2717ea3f68d444dae1eaa0b7cb20b4e9df83f048d498eb9ff64e"
+    "fromVersionCode": 7,
+    "fromApkSha256": "d0d5da19934a2717ea3f68d444dae1eaa0b7cb20b4e9df83f048d498eb9ff64e",
+    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.3-8/LIBRARY-X-0.5.2-to-0.5.3.bsdiff",
+    "patchSizeBytes": 601056,
+    "patchSha256": "7d5bd56ac5c0f85db1838ac97a2bb978a75f0c413af0a2be2f859f8b7862f5b8",
+    "targetApkSizeBytes": 27823382,
+    "targetApkSha256": "7905fc339c83684f9b2d403985532c88ee5e3c4c080c8f616656b462cb5427a4"
   }
 }
