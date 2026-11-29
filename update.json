@@ -1,13 +1,14 @@
 {
-  "versionCode": 10,
-  "versionName": "0.5.5",
-  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.5-10/app-release.apk",
+  "versionCode": 11,
+  "versionName": "0.5.6",
+  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.6-11/app-release.apk",
   "apkSizeBytes": 19180254,
-  "apkSha256": "ac25f849cce197144b6fa6fb8cdb4ee9c4037fb1efbd331c819e310883029775",
+  "apkSha256": "b73db5d6ee4247baf3d73995efd1424da1bed34b344494c82151acea811a7045",
   "releaseNotes": [
-    "رفع تداخل تشخیص حرکت/زوم با ورق‌زن افقی PDF؛ سوایپ صفحه مستقیماً به صفحه‌گردان سپرده شد. زوم لمسی موقتاً غیرفعال شد تا ورق‌زدن قابل‌اعتماد باشد."
+    "رفع خطای Base64 در به‌روزرسانی؛ دریافت مانیفست و امضا از GitHub API برای جلوگیری از کش فایل قدیمی.",
+    "اصلاحات ورق‌زدن PDF نسخهٔ قبل حفظ شده است."
   ],
   "updateType": "apk",
   "minimumSupportedVersionCode": null,
-  "publishedAt": "2026-11-29T17:22:42Z"
+  "publishedAt": "2026-11-29T17:31:13Z"
 }
