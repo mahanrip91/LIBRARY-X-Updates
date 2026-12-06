@@ -1,25 +1,25 @@
 {
-  "versionCode": 16,
-  "versionName": "0.5.11",
-  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.11-16/app-release.apk",
-  "apkSizeBytes": 19213018,
-  "apkSha256": "7df1fbad88547c63e7256ca69b74e68ac1f265ef8fcc5be434d2da2fbe6a4344",
+  "versionCode": 17,
+  "versionName": "0.5.12",
+  "apkUrl": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.12-17/LIBRARY-X-0.5.12.apk",
+  "apkSizeBytes": 19229402,
+  "apkSha256": "2ae2d36da3fe6c9efb7a6786196b7ae395d8247f12a7a4315e71520dedd08229",
   "releaseNotes": [
-    "افزودن کتاب حالا دو روش جداگانه دارد: افزودن تکی PDF یا افزودن چندتایی از فایل ZIP.",
-    "در روش ZIP، همه PDFهای معتبر استخراج می‌شوند و کتاب‌های تکراری دوباره وارد نمی‌شوند.",
-    "قفسه‌ها دکمهٔ مستقل «باز کردن قفسه» دارند و داخل هر قفسه جلد کتاب‌ها، درصد مطالعه، صفحهٔ فعلی و وضعیت خواندن نمایش داده می‌شود.",
-    "با انتخاب هر کتاب در قفسه، همان کتاب مستقیماً باز می‌شود."
+    "صفحهٔ اشتراک اضافه شد؛ وضعیت فعال یا غیرفعال را نشان می‌دهد و با لمس آن، جزئیات اعتبار و تاریخ پایان نمایش داده می‌شود.",
+    "همگام‌سازی ابری مقاوم‌تر شد؛ نشست حساب پیش از ثبت بررسی می‌شود، دانلودهای ناموفق یک بار دوباره امتحان می‌شوند و خطای یک کتاب، همگام‌سازی بقیه را متوقف نمی‌کند.",
+    "برای هر کتاب محلی در کتابخانه، دکمهٔ همگام‌سازی جداگانه اضافه شد.",
+    "در ارتباط‌های پذیرفته‌شده، بخش «کتاب‌های دوست» مشخصات کتاب‌های ابری دوست را نمایش می‌دهد؛ PDF فقط با انتخاب «دانلود PDF و افزودن به کتابخانه» دریافت می‌شود."
   ],
   "updateType": "apk",
   "minimumSupportedVersionCode": null,
-  "publishedAt": "2026-11-29T19:37:10Z",
+  "publishedAt": "2026-12-06T19:24:57Z",
   "delta": {
-    "fromVersionCode": 15,
-    "fromApkSha256": "39003f11cabf19c84407fd34558dcb932c8c69dfd20e56ac67b016a2eae668c8",
-    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.11-16/LIBRARY-X-0.5.10-to-0.5.11.bsdiff",
-    "patchSha256": "50e3044354f91296e3a9ada59406265e3ad06848166f419cafa5fa75f5f94424",
-    "patchSizeBytes": 3513990,
-    "targetApkSizeBytes": 19213018,
-    "targetApkSha256": "7df1fbad88547c63e7256ca69b74e68ac1f265ef8fcc5be434d2da2fbe6a4344"
+    "fromVersionCode": 16,
+    "fromApkSha256": "7df1fbad88547c63e7256ca69b74e68ac1f265ef8fcc5be434d2da2fbe6a4344",
+    "url": "https://github.com/mahanrip91/LIBRARY-X-Updates/releases/download/v0.5.12-17/LIBRARY-X-0.5.11-to-0.5.12.bsdiff",
+    "patchSha256": "7e73ae434c3178b846e9c44c85cdcdd3f97f2ccaa95b14bc9199bfff94cede68",
+    "patchSizeBytes": 6615068,
+    "targetApkSizeBytes": 19229402,
+    "targetApkSha256": "2ae2d36da3fe6c9efb7a6786196b7ae395d8247f12a7a4315e71520dedd08229"
   }
 }
